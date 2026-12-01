@@ -42,7 +42,7 @@ Homepage = "https://github.com/oxivanisher/scansort2nextcloud"
 Issues = "https://github.com/oxivanisher/scansort2nextcloud/issues"
 
 [project.optional-dependencies]
-ocr = ["ocrmypdf>=16"]
+ocr = ["ocrmypdf>=17.14.2"]
 dev = ["pytest>=8", "respx>=0.23.1", "ruff>=0.17.3"]
 
 [project.scripts]
